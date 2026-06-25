@@ -1,0 +1,104 @@
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+th {
+    background: #f4f4f4;
+}
+.btn {
+    padding: 5px 10px;
+    margin: 2px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+/* Ajouter */
+.btn-add {
+    background: #28a745; /* Vert */
+    color: #fff;
+}
+
+/* Supprimer */
+.btn-delete {
+    background: #dc3545; /* Rouge */
+    color: #fff;
+}
+
+/* Détails */
+.btn-details {
+    background: #007bff; /* Bleu */
+    color: #fff;
+}
+
+/* Modifier */
+.btn-edit {
+    background: #ffc107; /* Jaune */
+    color: #fff;
+}
+
+/* Effet de survol pour plus d'interaction */
+.btn-add:hover {
+    background: #218838; /* Vert foncé */
+}
+.btn-details, .btn-edit, .btn-delete {
+    text-decoration: none; /* Supprime le soulignement */
+}
+
+
+.btn-delete:hover {
+    background: #c82333; /* Rouge foncé */
+}
+
+.btn-details:hover {
+    background: #0056b3; /* Bleu foncé */
+}
+
+.btn-edit:hover {
+    background: #e0a800; /* Jaune foncé */
+}
+
+
+.add-button-container {
+    display: flex;
+    justify-content: flex-end;
+    margin: 20px;
+}
+
+
+.add-button {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.add-button ion-icon {
+    margin-left: 8px;
+}
+
+/* Pour aligner les boutons sur la même ligne dans la colonne Actions */
+.actions-buttons {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px; /* Espacement entre les boutons */
+}
+
+/* ion-icon { */
+/* color: white; ou une autre couleur visible */
+/* font-size: 18px; Ajustez la taille de l'icône si nécessaire */
+/* vertical-align: middle; Aligne l'icône avec le texte du bouton */
+/* } */
+
